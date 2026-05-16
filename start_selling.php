@@ -15,7 +15,7 @@ include("header.php");
 
 <body>
     <form action="" method="POST">
-        <p>Kunwari dito may validation if legal ang i ssell na product and also kung legal age </p>
+        <p>Kunwari dito may validation if legal ang i ssell na product and also kung legal age paracticing gittt </p>
         <input type="submit" name="StartSelling" value="Start Selling">
     </form>
 </body>

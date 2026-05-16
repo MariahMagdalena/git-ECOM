@@ -9,6 +9,6 @@ include("header.php");
     <title>Document</title>
 </head>
 <body>
-    <h1>Andine ka sa Shop php </h1>
+    <h1>Andine ka sa Shop php practicing versions in gittt </h1>
 </body>
 </html>
