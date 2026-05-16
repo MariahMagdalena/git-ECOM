@@ -1,0 +1,63 @@
+ECOMMERCE SYSTEM
+
+-- USERS
+---seller
+---buyer
+---rider
+---admin
+
+CRUD
+
+-----ADMIN-----
+able to manage users block,add,delete
+check stock and do crud
+panel will have total user and seller 
+total number of items per categories
+pag si user nag cancel ng order or nag request ng 
+refund it will be reflected on the admin panel
+si admin is also capable of retrieving deleted products
+
+
+-----seller-----
+- add product
+  - price
+  - picture
+  - stock no.
+  - classification 
+  (Fashion/Apparel, Electronics, Food/Beverages, 
+  Home/Furniture, Toys/Hobbies/DIY)
+  - description
+
+- update product
+- delete product
+- retrieve the deleted product
+- Check Order of Users
+
+-----buyer-----
+- add order
+  - place order
+  - add to cart
+- delete order
+- Check Orders
+- Check Order Status
+Pending
+Preparing
+Shipped
+Delivered
+- rate the seller(if order arrived)
+
+-----features-----
+- chat bot
+- receipt generator
+- order status system??
+
+-------------------------------------------------------------
+
+tables
+
+users
+username password role blocked
+
+
+
+Every user is buyer but also can sell the default value is Buyer
